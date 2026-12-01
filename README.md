@@ -47,3 +47,9 @@ Photon reduces manual order lookups and repetitive email replies. The support fo
 For illustration, automating 100 weekly order-status requests at three minutes each frees up five staff hours per week. At ₦3,000 per staff hour, that represents ₦15,000 in staff time before software costs. These figures illustrate the calculation and are not measured project results.
 
 A customer rollout would use a live order source and a Zapier plan that supports the required workflows.
+
+## Screenshots
+
+- [Chatbot order tracking conversation](screenshots/chatbot-order-tracking.png)
+- [Zapier workflows](screenshots/zapier-workflows.png)
+- [Slack escalation alerts](screenshots/slack-escalation.png)
